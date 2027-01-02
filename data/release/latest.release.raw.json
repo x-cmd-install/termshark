@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 901,
       "digest": null,
-      "download_count": 2387,
+      "download_count": 2403,
       "created_at": "2022-07-11T22:25:27Z",
       "updated_at": "2022-07-11T22:25:28Z",
       "browser_download_url": "https://github.com/gcla/termshark/releases/download/v2.4.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": null,
-      "download_count": 112,
+      "download_count": 113,
       "created_at": "2022-07-11T22:25:27Z",
       "updated_at": "2022-07-11T22:25:28Z",
       "browser_download_url": "https://github.com/gcla/termshark/releases/download/v2.4.0/checksums.txt.sig"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5665103,
       "digest": null,
-      "download_count": 6067,
+      "download_count": 6085,
       "created_at": "2022-07-11T22:25:27Z",
       "updated_at": "2022-07-11T22:25:33Z",
       "browser_download_url": "https://github.com/gcla/termshark/releases/download/v2.4.0/termshark_2.4.0_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6144299,
       "digest": null,
-      "download_count": 57791,
+      "download_count": 57965,
       "created_at": "2022-07-11T22:25:27Z",
       "updated_at": "2022-07-11T22:25:34Z",
       "browser_download_url": "https://github.com/gcla/termshark/releases/download/v2.4.0/termshark_2.4.0_linux_x64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6157784,
       "digest": null,
-      "download_count": 3059,
+      "download_count": 3077,
       "created_at": "2022-07-11T22:25:27Z",
       "updated_at": "2022-07-11T22:25:34Z",
       "browser_download_url": "https://github.com/gcla/termshark/releases/download/v2.4.0/termshark_2.4.0_macOS_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6374380,
       "digest": null,
-      "download_count": 537,
+      "download_count": 552,
       "created_at": "2022-07-11T22:25:27Z",
       "updated_at": "2022-07-11T22:25:34Z",
       "browser_download_url": "https://github.com/gcla/termshark/releases/download/v2.4.0/termshark_2.4.0_macOS_x64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 6078816,
       "digest": null,
-      "download_count": 5033,
+      "download_count": 5061,
       "created_at": "2022-07-11T22:25:27Z",
       "updated_at": "2022-07-11T22:25:33Z",
       "browser_download_url": "https://github.com/gcla/termshark/releases/download/v2.4.0/termshark_2.4.0_windows_x64.zip"
